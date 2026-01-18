@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>บอกรัก</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>คุณน่ารักมากๆเลย</h1>
+        <button id="complimentBtn">กดตรงนี้ดูสิแล้วคุณจะได้สิ่งดี</button>
+        <div id="message" style="display:none;">วันนี้เป็นไงมั้งพักบ้างนะคนน่ารัก</div>
+    </div>
+    <script>
+        document.getElementById('complimentBtn').addEventListener('click', function() {
+            document.getElementById('message').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
